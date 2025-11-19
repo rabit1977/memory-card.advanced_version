@@ -62,7 +62,7 @@ export default function MemoryGamePage() {
     <div
       className={cn(
         'min-h-screen w-full flex flex-col font-sans',
-        'bg-gradient-to-br transition-colors duration-700',
+        'bg-linear-to-br transition-colors duration-700',
         currentTheme.bg
       )}
     >

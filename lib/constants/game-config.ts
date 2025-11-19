@@ -27,28 +27,28 @@ export const THEMES: Record<string, ThemeConfig> = {
   tech: {
     name: 'Cyber Tech',
     bg: 'from-slate-900 via-slate-800 to-slate-900',
-    cardBack: 'bg-gradient-to-br from-indigo-600 to-indigo-700',
+    cardBack: 'bg-linear-to-br from-indigo-600 to-indigo-700',
     accent: 'text-indigo-400',
     iconSet: 'tech',
   },
   space: {
     name: 'Deep Space',
     bg: 'from-violet-950 via-fuchsia-950 to-violet-950',
-    cardBack: 'bg-gradient-to-br from-fuchsia-600 to-fuchsia-700',
+    cardBack: 'bg-linear-to-br from-fuchsia-600 to-fuchsia-700',
     accent: 'text-fuchsia-400',
     iconSet: 'space',
   },
   ocean: {
     name: 'Ocean Dreams',
     bg: 'from-blue-900 via-cyan-900 to-teal-900',
-    cardBack: 'bg-gradient-to-br from-cyan-600 to-cyan-700',
+    cardBack: 'bg-linear-to-br from-cyan-600 to-cyan-700',
     accent: 'text-cyan-400',
     iconSet: 'ocean', // Create new icon set
   },
   arcade: {
     name: 'Retro Arcade',
     bg: 'from-zinc-900 via-neutral-900 to-zinc-900',
-    cardBack: 'bg-gradient-to-br from-emerald-600 to-emerald-700',
+    cardBack: 'bg-linear-to-br from-emerald-600 to-emerald-700',
     accent: 'text-emerald-400',
     iconSet: 'arcade',
   },

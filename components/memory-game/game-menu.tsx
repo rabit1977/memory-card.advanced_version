@@ -30,7 +30,7 @@ export function GameMenu({
     <motion.div
       className={cn(
         'min-h-screen w-full flex items-center justify-center p-4',
-        'bg-gradient-to-br',
+        'bg-linear-to-br',
         currentTheme.bg
       )}
       initial={{ opacity: 0 }}
@@ -50,13 +50,13 @@ export function GameMenu({
           animate={{ scale: 1, rotate: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <div className='bg-gradient-to-br from-indigo-500 to-purple-600 p-5 rounded-2xl shadow-xl'>
+          <div className='bg-linear-to-br from-indigo-500 to-purple-600 p-5 rounded-2xl shadow-xl'>
             <Brain className='w-12 h-12 text-white' />
           </div>
         </motion.div>
 
         {/* Title */}
-        <h1 className='text-4xl font-bold text-center mb-2 bg-clip-text text-transparent bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200'>
+        <h1 className='text-4xl font-bold text-center mb-2 bg-clip-text text-transparent bg-linear-to-r from-indigo-200 via-purple-200 to-pink-200'>
           MindMatch Pro
         </h1>
         <p className='text-center text-white/60 mb-8'>
@@ -79,7 +79,7 @@ export function GameMenu({
                     key={themeKey}
                     onClick={() => onThemeChange(themeKey)}
                     className={cn(
-                      'p-3 rounded-xl border-2 transition-all',
+                      `p-3 rounded-xl border-2 transition-all `,
                       isSelected
                         ? 'bg-white/30 border-white/60 shadow-lg scale-105'
                         : 'bg-black/20 border-white/10 hover:bg-white/10 hover:border-white/30'
@@ -87,13 +87,13 @@ export function GameMenu({
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
-                    <div className='text-sm font-medium capitalize mb-2'>
+                    <div className='text-sm font-medium capitalize mb-2 text-slate-300'>
                       {themeKey}
                     </div>
                     <div
                       className={cn(
                         'h-2 w-full rounded-full',
-                        `bg-gradient-to-r ${theme.bg}`
+                        `bg-linear-to-r ${theme.bg}`
                       )}
                     />
                   </motion.button>
@@ -127,7 +127,7 @@ export function GameMenu({
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                     >
-                      <div className='capitalize font-semibold mb-1'>
+                      <div className='capitalize font-semibold mb-1 text-slate-300'>
                         {diffKey}
                       </div>
                       {bestScore && (

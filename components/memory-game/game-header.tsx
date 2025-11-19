@@ -28,12 +28,12 @@ export function GameHeader({
 }: GameHeaderProps) {
   return (
     <motion.header
-      className='w-full p-4 sm:p-6 backdrop-blur-xl bg-black/20 border-b border-white/10 sticky top-0 z-40'
+      className='w-full p-4 sm:p-6 backdrop-blur-xl bg-black/20 border-b border-white/10 sticky top-0 z-40 text-white/80'
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5, type: 'spring' }}
     >
-      <div className='max-w-7xl mx-auto flex justify-between items-center text-white'>
+      <div className='max-w-7xl mx-auto flex justify-between items-center'>
         {/* Left: Menu Button & Theme Name */}
         <div className='flex items-center gap-3'>
           <button
